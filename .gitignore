@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Keras / model weights
+*.keras
+*.h5
+*.pt
+*.onnx
+
+# Training artifacts
+runs/
+dcgan_progress/
+best_*.keras
+dcgan_*.keras
+dcgan_*.png
+*.gif
+
+# Saved images from notebooks
+perceptron_results.png
+perceptron_surface.png
+cnn_training_curves.png
+cnn_inference.png
+age_pred_vs_actual.png
+age_samples.png
+yolo_comparison.png
+yolo_predictions.png
+yolo_curves.png
+
+# Dataset cache (downloaded by kagglehub)
+~/.cache/kagglehub/
+
+# Converted images and YOLO dataset (generated, not source)
+ex5/images_jpg/
+ex5/yolo_dataset/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.code-workspace
